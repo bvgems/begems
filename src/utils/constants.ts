@@ -1,22 +1,19 @@
 export const shades = [
   {
     name: "Vivid Royal Blue",
-    image:
-      `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME || "oko8ywzn"}/image/upload/v1792433613/Gemstone%20Shapes/Sapphire/Shades/royal-blue.webp`,
+    image: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME || "oko8ywzn"}/image/upload/v1792433613/Gemstone%20Shapes/Sapphire/Shades/royal-blue.webp`,
     description:
       "Darker, rich, and saturated royal blue hue. Known for its depth and intensity.",
   },
   {
     name: "Medium Light Cornflower Blue",
-    image:
-      `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME || "oko8ywzn"}/image/upload/v1792433614/Gemstone%20Shapes/Sapphire/Shades/medium-cornflower.webp`,
+    image: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME || "oko8ywzn"}/image/upload/v1792433614/Gemstone%20Shapes/Sapphire/Shades/medium-cornflower.webp`,
     description:
       "Lighter and brighter blue hue with vibrant brilliance and sparkle.",
   },
   {
     name: "Medium Navy Blue",
-    image:
-      `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME || "oko8ywzn"}/image/upload/v1792433615/Gemstone%20Shapes/Sapphire/Shades/navy-blue.webp`,
+    image: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME || "oko8ywzn"}/image/upload/v1792433615/Gemstone%20Shapes/Sapphire/Shades/navy-blue.webp`,
     description: "Deep navy tone with elegant brilliance and rich saturation.",
   },
 ];
@@ -37,18 +34,15 @@ export const GemstonesByBirthMonths = [
   {
     month: "May",
     gemstone: "Emerald",
-    image_url:
-      `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130426/RD_Z_emh9yw.jpg`,
+    image_url: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130426/RD_Z_emh9yw.jpg`,
     products: [
       {
-        image:
-          "/assets/shopify/raw_3fc1e418-4c8c-4f90-a898-6b0a640705c3.png",
+        image: "/assets/shopify/raw_3fc1e418-4c8c-4f90-a898-6b0a640705c3.png",
         title: "Emerald Rings",
         link: "/jewelry/rings?stone=emerald",
       },
       {
-        image:
-          "/assets/shopify/raw_b75b25f6-c44b-4583-90e1-1a5ff66519e3.png",
+        image: "/assets/shopify/raw_b75b25f6-c44b-4583-90e1-1a5ff66519e3.png",
         title: "Emerald Necklaces",
         link: "/jewelry/necklaces?stone=emerald",
       },
@@ -59,8 +53,7 @@ export const GemstonesByBirthMonths = [
         link: "/jewelry/earrings?stone=emerald",
       },
       {
-        image:
-          `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130426/RD_Z_emh9yw.jpg`,
+        image: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130426/RD_Z_emh9yw.jpg`,
         title: "Loose Gemstones",
         link: "/calibrated-stones/emerald",
       },
@@ -69,24 +62,20 @@ export const GemstonesByBirthMonths = [
   {
     month: "June",
     gemstone: "Alexandrite",
-    image_url:
-      `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130570/IMG_2131_zgoi6w.png`,
+    image_url: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130570/IMG_2131_zgoi6w.png`,
   },
   {
     month: "July",
     gemstone: "Ruby",
-    image_url:
-      `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130571/IMG_2626-3_pju0li.png`,
+    image_url: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130571/IMG_2626-3_pju0li.png`,
     products: [
       {
-        image:
-          "/assets/shopify/raw_5acd9d11-d4b6-439f-bf4f-25dc5f8a3034.png",
+        image: "/assets/shopify/raw_5acd9d11-d4b6-439f-bf4f-25dc5f8a3034.png",
         title: "Ruby Rings",
         link: "/jewelry/rings?stone=ruby",
       },
       {
-        image:
-          "/assets/shopify/raw_18e3b9eb-f92d-4b56-9a42-d49d793e789a.png",
+        image: "/assets/shopify/raw_18e3b9eb-f92d-4b56-9a42-d49d793e789a.png",
         title: "Ruby Necklaces",
         link: "/jewelry/necklaces?stone=ruby",
       },
@@ -97,8 +86,7 @@ export const GemstonesByBirthMonths = [
         link: "/jewelry/earrings?stone=ruby",
       },
       {
-        image:
-          `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130571/IMG_2626-3_pju0li.png`,
+        image: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130571/IMG_2626-3_pju0li.png`,
         title: "Loose Gemstones",
         link: "/calibrated-stones/ruby",
       },
@@ -113,18 +101,15 @@ export const GemstonesByBirthMonths = [
   {
     month: "September",
     gemstone: "Sapphire",
-    image_url:
-      `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130571/RD_AA_SRD00042208_p8ijmh.jpg`,
+    image_url: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130571/RD_AA_SRD00042208_p8ijmh.jpg`,
     products: [
       {
-        image:
-          "/assets/shopify/raw_5b0afe2d-24fd-4837-9272-a3649b33c9f8.png",
+        image: "/assets/shopify/raw_5b0afe2d-24fd-4837-9272-a3649b33c9f8.png",
         title: "Sapphire Rings",
         link: "/jewelry/rings?stone=Blue Sapphire",
       },
       {
-        image:
-          "/assets/shopify/raw_13243bcb-54ea-48f8-8b75-413502f71169.png",
+        image: "/assets/shopify/raw_13243bcb-54ea-48f8-8b75-413502f71169.png",
         title: "Sapphire Necklaces",
         link: "/jewelry/necklaces?stone=Blue Sapphire",
       },
@@ -135,8 +120,7 @@ export const GemstonesByBirthMonths = [
         link: "/jewelry/earrings?stone=Blue Sapphire",
       },
       {
-        image:
-          `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130571/RD_AA_SRD00042208_p8ijmh.jpg`,
+        image: `https://res.cloudinary.com/${process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME}/image/upload/v1793130571/RD_AA_SRD00042208_p8ijmh.jpg`,
         title: "Loose Gemstones",
         link: "/calibrated-stones/sapphire",
       },
@@ -1426,7 +1410,7 @@ export const ShapeFilterList = [
 ];
 
 export const FreeSizeShapeFilterList = ShapeFilterList.filter(
-  (s) => s.value !== "Straight Baguette"
+  (s) => s.value !== "Straight Baguette",
 );
 
 export const LayoutQuality = [
@@ -1680,15 +1664,48 @@ export const SapphireLooseGemstoneColorOptions = [
   { value: "Green", color: "#22C55E", image: "/assets/greencolor.webp" },
   { value: "Orange", color: "#F97316", image: "/assets/orange2.webp" },
   { value: "Purple", color: "#800080", image: "/assets/purplecolor.webp" },
-  { value: "White", color: "#FFFFFF", image: "https://res.cloudinary.com/oko8ywzn/image/upload/v1792440572/Gemstone%20Shapes/Sapphire/Swatches/sapphire-white-swatch.png" },
-  { value: "Black", color: "#000000", image: "https://res.cloudinary.com/oko8ywzn/image/upload/v1792440573/Gemstone%20Shapes/Sapphire/Swatches/sapphire-black-swatch.png" },
-  { value: "Red", color: "#DC2626", image: "https://res.cloudinary.com/oko8ywzn/image/upload/v1792440573/Gemstone%20Shapes/Sapphire/Swatches/sapphire-red-swatch.png" },
+  {
+    value: "White",
+    color: "#FFFFFF",
+    image:
+      "https://res.cloudinary.com/oko8ywzn/image/upload/v1792440572/Gemstone%20Shapes/Sapphire/Swatches/sapphire-white-swatch.png",
+  },
+  {
+    value: "Black",
+    color: "#000000",
+    image:
+      "https://res.cloudinary.com/oko8ywzn/image/upload/v1792440573/Gemstone%20Shapes/Sapphire/Swatches/sapphire-black-swatch.png",
+  },
+  {
+    value: "Red",
+    color: "#DC2626",
+    image:
+      "https://res.cloudinary.com/oko8ywzn/image/upload/v1792440573/Gemstone%20Shapes/Sapphire/Swatches/sapphire-red-swatch.png",
+  },
 ];
 
 export const TopazLooseGemstoneColorOptions = [
-  { value: "Sky Blue", label: "Sky Blue", color: "#87CEEB", image: "https://res.cloudinary.com/oko8ywzn/image/upload/v1793038894/Gemstone%20Shapes/Topaz/Sky_Blue/AA/topaz-sky-blue-natural-aa-round.png" },
-  { value: "Swiss Blue", label: "Swiss Blue", color: "#00A4E4", image: "https://res.cloudinary.com/oko8ywzn/image/upload/v1793038839/Gemstone%20Shapes/Topaz/Swiss_Blue/AA/topaz-swiss-blue-natural-aa-round.png" },
-  { value: "London Blue", label: "London Blue", color: "#1B4D68", image: "https://res.cloudinary.com/oko8ywzn/image/upload/v1793038910/Gemstone%20Shapes/Topaz/London_Blue/AA/topaz-london-blue-natural-aa-round.png" },
+  {
+    value: "Sky Blue",
+    label: "Sky Blue",
+    color: "#87CEEB",
+    image:
+      "https://res.cloudinary.com/oko8ywzn/image/upload/v1793038894/Gemstone%20Shapes/Topaz/Sky_Blue/AA/topaz-sky-blue-natural-aa-round.png",
+  },
+  {
+    value: "Swiss Blue",
+    label: "Swiss Blue",
+    color: "#00A4E4",
+    image:
+      "https://res.cloudinary.com/oko8ywzn/image/upload/v1793038839/Gemstone%20Shapes/Topaz/Swiss_Blue/AA/topaz-swiss-blue-natural-aa-round.png",
+  },
+  {
+    value: "London Blue",
+    label: "London Blue",
+    color: "#1B4D68",
+    image:
+      "https://res.cloudinary.com/oko8ywzn/image/upload/v1793038910/Gemstone%20Shapes/Topaz/London_Blue/AA/topaz-london-blue-natural-aa-round.png",
+  },
 ];
 
 export const FreeSizeSapphireColorOptions = [
@@ -1698,8 +1715,18 @@ export const FreeSizeSapphireColorOptions = [
   { value: "Green", color: "#22C55E", image: "/assets/greencolor.webp" },
   { value: "Orange", color: "#F97316", image: "/assets/orange2.webp" },
   { value: "Purple", color: "#800080", image: "/assets/purplecolor.webp" },
-  { value: "White", color: "#FFFFFF", image: "https://res.cloudinary.com/oko8ywzn/image/upload/v1792440572/Gemstone%20Shapes/Sapphire/Swatches/sapphire-white-swatch.png" },
-  { value: "Teal", color: "#008080", image: "https://res.cloudinary.com/oko8ywzn/image/upload/v1792439039/Gemstone%20Shapes/Sapphire/Teal/sapphire-teal-round.png" },
+  {
+    value: "White",
+    color: "#FFFFFF",
+    image:
+      "https://res.cloudinary.com/oko8ywzn/image/upload/v1792440572/Gemstone%20Shapes/Sapphire/Swatches/sapphire-white-swatch.png",
+  },
+  {
+    value: "Teal",
+    color: "#008080",
+    image:
+      "https://res.cloudinary.com/oko8ywzn/image/upload/v1792439039/Gemstone%20Shapes/Sapphire/Teal/sapphire-teal-round.png",
+  },
 ];
 
 export const FreeSizeOrigins: any = {
@@ -1764,7 +1791,7 @@ export const tradeShows: TradeShow[] = [
   },
   {
     name: "GJX Tucson",
-    booth: "TBD",
+    booth: "Booth - 1234/1434",
     website: "https://gjx.rocks/",
     logo: "/assets/gjx-logo.png", // Use a placeholder or appropriate logo path if it doesn't exist
     location: "Tucson, Arizona",
@@ -1779,5 +1806,5 @@ export const tradeShows: TradeShow[] = [
     location: "Las Vegas, Nevada",
     start: "06-04-2027",
     end: "06-07-2027",
-  }
+  },
 ];
